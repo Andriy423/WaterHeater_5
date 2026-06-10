@@ -1,0 +1,126 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<OpcUaSource FileVersion="8" ArVersion="B4.92">
+  <Aliases>
+    <ACLAliases />
+    <EURangeViolationAliases />
+    <EURangesAliases />
+    <EngineeringUnitAliases />
+  </Aliases>
+  <DefaultView>
+    <Module Name="&lt;Default&gt;">
+      <GlobalVariables Name="Global Variables">
+        <Variable Name="LevelTank">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="HighLevelAlarm">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="TempTank">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="PressureOut">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="TempOut">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="TempHeater">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="ConsumptionIn">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="ConsumptionOut">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="AValveColdWaterLess">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="AValveColdWaterMore">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="AValveSteamLess">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="AValveSteamMore">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="IsSimulation" />
+        <Variable Name="MotorMixerFB" />
+        <Variable Name="MotorMixerRun">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="MotorPumpFB" />
+        <Variable Name="MotorPumpRun">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="ValveHeaterToTankClosed" />
+        <Variable Name="ValveHeaterToTankOpen">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="ValveHeaterToTankOpened" />
+        <Variable Name="ValveOut1Closed" />
+        <Variable Name="ValveOut1Open">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="ValveOut1Opened" />
+        <Variable Name="ValveOut2Closed" />
+        <Variable Name="ValveOut2Open">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="ValveOut2Opened" />
+        <Variable Name="ValveOut3Closed" />
+        <Variable Name="ValveOut3Open">
+          <Variable Name="Signal">
+            <Variable Name="PrepVal" />
+          </Variable>
+        </Variable>
+        <Variable Name="ValveOut3Opened" />
+        <Variable Name="LevelTankViz" />
+      </GlobalVariables>
+      <Task Name="Simulation">
+        <Variable Name="dt" />
+        <Variable Name="simLevel" />
+        <Variable Name="simPosSteamIn" />
+        <Variable Name="simPosWaterIn" />
+        <Variable Name="simTempHeater" />
+        <Variable Name="simTempTank" />
+      </Task>
+    </Module>
+  </DefaultView>
+</OpcUaSource>

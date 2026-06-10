@@ -1,0 +1,139 @@
+﻿@import "mixins.scss";
+#content_tank_ToggleSwitch2 {
+	@include elemAutoHeight(30);
+}
+#content_tank_ToggleSwitch2 {
+	@include elemTop(260);
+}
+#content_tank_ToggleSwitch2 {
+	@include elemLeft(155);
+}
+#content_tank_ToggleSwitch2 {
+	@include elemAutoWidth(81);
+}
+#content_tank_ToggleSwitch2 {
+		z-index: 0;
+}
+#content_tank_NumericOutput9 {
+	@include elemAutoHeight(30);
+}
+#content_tank_NumericOutput9 {
+	@include elemTop(210);
+}
+#content_tank_NumericOutput9 {
+	@include elemLeft(155);
+}
+#content_tank_NumericOutput9 {
+	@include elemAutoWidth(79);
+}
+#content_tank_NumericOutput9 {
+		z-index: 1;
+}
+#content_tank_Label6 {
+	@include elemAutoHeight(30);
+}
+#content_tank_Label6 {
+	@include elemTop(180);
+}
+#content_tank_Label6 {
+	@include elemLeft(130);
+}
+#content_tank_Label6 {
+	@include elemAutoWidth(121);
+}
+#content_tank_Label6 {
+		z-index: 2;
+}
+#content_tank_Label6 {
+		border-width: 0px;
+}
+#content_tank_Label6 {
+		font-size: 18px;
+}
+#content_tank_NumericOutput2 {
+	@include elemAutoHeight(30);
+}
+#content_tank_NumericOutput2 {
+	@include elemTop(345);
+}
+#content_tank_NumericOutput2 {
+	@include elemLeft(160);
+}
+#content_tank_NumericOutput2 {
+	@include elemAutoWidth(79);
+}
+#content_tank_NumericOutput2 {
+		z-index: 3;
+}
+#content_tank_Label4 {
+	@include elemAutoHeight(30);
+}
+#content_tank_Label4 {
+	@include elemTop(315);
+}
+#content_tank_Label4 {
+	@include elemLeft(110);
+}
+#content_tank_Label4 {
+	@include elemAutoWidth(175);
+}
+#content_tank_Label4 {
+		z-index: 4;
+}
+#content_tank_Label4 {
+		border-width: 0px;
+}
+#content_tank_Label4 {
+		font-size: 18px;
+}
+#content_tank_LinearGauge1 {
+	@include elemTop(140);
+}
+#content_tank_LinearGauge1 {
+	@include elemLeft(470);
+}
+#content_tank_LinearGauge1 {
+	@include elemWidth(110);
+}
+#content_tank_LinearGauge1 {
+	@include elemHeight(245);
+}
+#content_tank_LinearGauge1 {
+		z-index: 5;
+}
+#content_tank_Ellipse1 {
+	@include elemTop(105);
+}
+#content_tank_Ellipse1 {
+	@include elemLeft(515);
+}
+#content_tank_Ellipse1 {
+	@include elemWidth(40);
+}
+#content_tank_Ellipse1 {
+	@include elemHeight(40);
+}
+#content_tank_Ellipse1 {
+		z-index: 6;
+}
+#content_tank_Ellipse1 {
+		background-color: rgba(0, 192, 0, 1);
+}
+#content_tank_Ellipse2 {
+	@include elemTop(105);
+}
+#content_tank_Ellipse2 {
+	@include elemLeft(515);
+}
+#content_tank_Ellipse2 {
+	@include elemWidth(40);
+}
+#content_tank_Ellipse2 {
+	@include elemHeight(40);
+}
+#content_tank_Ellipse2 {
+		z-index: 7;
+}
+#content_tank_Ellipse2 {
+		background-color: rgba(255, 0, 0, 1);
+}

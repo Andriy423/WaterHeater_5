@@ -1,0 +1,46 @@
+﻿@import "mixins.scss";
+#content_avalve_water_NumericOutput7 {
+	@include elemAutoHeight(30);
+}
+#content_avalve_water_NumericOutput7 {
+	@include elemTop(300);
+}
+#content_avalve_water_NumericOutput7 {
+	@include elemLeft(360);
+}
+#content_avalve_water_NumericOutput7 {
+	@include elemAutoWidth(79);
+}
+#content_avalve_water_NumericOutput7 {
+		z-index: 0;
+}
+#content_avalve_water_ToggleButton2 {
+	@include elemAutoHeight(30);
+}
+#content_avalve_water_ToggleButton2 {
+	@include elemTop(300);
+}
+#content_avalve_water_ToggleButton2 {
+	@include elemLeft(440);
+}
+#content_avalve_water_ToggleButton2 {
+	@include elemAutoWidth(41);
+}
+#content_avalve_water_ToggleButton2 {
+		z-index: 1;
+}
+#content_avalve_water_ToggleButton4 {
+	@include elemAutoHeight(30);
+}
+#content_avalve_water_ToggleButton4 {
+	@include elemTop(300);
+}
+#content_avalve_water_ToggleButton4 {
+	@include elemLeft(320);
+}
+#content_avalve_water_ToggleButton4 {
+	@include elemAutoWidth(41);
+}
+#content_avalve_water_ToggleButton4 {
+		z-index: 2;
+}

@@ -1,0 +1,64 @@
+﻿@import "mixins.scss";
+#content_simulation_ToggleButton1 {
+	@include elemAutoHeight(30);
+}
+#content_simulation_ToggleButton1 {
+	@include elemTop(55);
+}
+#content_simulation_ToggleButton1 {
+	@include elemLeft(70);
+}
+#content_simulation_ToggleButton1 {
+	@include elemAutoWidth(125);
+}
+#content_simulation_ToggleButton1 {
+		z-index: 0;
+}
+#content_simulation_ToggleButton1 {
+	&:not(.disabled):not(.active):not(.checked){
+		background-color: rgba(255, 128, 128, 1);
+	}
+}
+#content_simulation_ToggleButton1 {
+	&.active:not(.disabled):not(.editMode){
+		background-color: rgba(219, 219, 219, 1);
+	}
+}
+#content_simulation_ToggleButton1 {
+	&.checked:not(.active):not(.disabled){
+		background-color: rgba(128, 255, 128, 1);
+	}
+}
+#content_simulation_NumericInput1 {
+	@include elemHeight(30);
+}
+#content_simulation_NumericInput1 {
+	@include elemTop(180);
+}
+#content_simulation_NumericInput1 {
+	@include elemLeft(70);
+}
+#content_simulation_NumericInput1 {
+	@include elemWidth(150);
+}
+#content_simulation_NumericInput1 {
+		z-index: 1;
+}
+#content_simulation_Label1 {
+	@include elemAutoHeight(30);
+}
+#content_simulation_Label1 {
+	@include elemTop(150);
+}
+#content_simulation_Label1 {
+	@include elemLeft(55);
+}
+#content_simulation_Label1 {
+	@include elemAutoWidth(180);
+}
+#content_simulation_Label1 {
+		z-index: 2;
+}
+#content_simulation_Label1 {
+		font-size: 18px;
+}

@@ -1,0 +1,14 @@
+VAR
+	simTempHeater : REAL;
+	simTempTank : REAL;
+	simLevel : REAL;
+	dt : REAL;
+	simPosWaterIn : REAL;
+	simPosSteamIn : REAL;
+	flowIn : REAL;
+	flowOut : REAL;
+	steamPower : REAL;
+	openOut : INT;
+	totalVolumeIn : REAL;
+	totalVolumeOut : REAL;
+END_VAR

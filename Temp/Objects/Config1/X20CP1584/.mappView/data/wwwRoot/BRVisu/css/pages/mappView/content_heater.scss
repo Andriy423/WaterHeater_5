@@ -1,0 +1,73 @@
+﻿@import "mixins.scss";
+#content_heater_NumericOutput6 {
+	@include elemAutoHeight(30);
+}
+#content_heater_NumericOutput6 {
+	@include elemTop(270);
+}
+#content_heater_NumericOutput6 {
+	@include elemLeft(115);
+}
+#content_heater_NumericOutput6 {
+	@include elemAutoWidth(79);
+}
+#content_heater_NumericOutput6 {
+		z-index: 0;
+}
+#content_heater_Label5 {
+	@include elemAutoHeight(30);
+}
+#content_heater_Label5 {
+	@include elemTop(240);
+}
+#content_heater_Label5 {
+	@include elemLeft(90);
+}
+#content_heater_Label5 {
+	@include elemAutoWidth(121);
+}
+#content_heater_Label5 {
+		z-index: 1;
+}
+#content_heater_Label5 {
+		border-width: 0px;
+}
+#content_heater_Label5 {
+		font-size: 18px;
+}
+#content_heater_NumericOutput5 {
+	@include elemAutoHeight(30);
+}
+#content_heater_NumericOutput5 {
+	@include elemTop(170);
+}
+#content_heater_NumericOutput5 {
+	@include elemLeft(110);
+}
+#content_heater_NumericOutput5 {
+	@include elemAutoWidth(79);
+}
+#content_heater_NumericOutput5 {
+		z-index: 2;
+}
+#content_heater_Label3 {
+	@include elemAutoHeight(30);
+}
+#content_heater_Label3 {
+	@include elemTop(140);
+}
+#content_heater_Label3 {
+	@include elemLeft(60);
+}
+#content_heater_Label3 {
+	@include elemAutoWidth(175);
+}
+#content_heater_Label3 {
+		z-index: 3;
+}
+#content_heater_Label3 {
+		border-width: 0px;
+}
+#content_heater_Label3 {
+		font-size: 18px;
+}

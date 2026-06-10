@@ -1,0 +1,4 @@
+$(AS_PROJECT_PATH)/Logical/Libraries/FileIO/FileIO.fun
+$(AS_PROJECT_PATH)/Logical/Libraries/FileIO/FileIO.var
+$(AS_PROJECT_PATH)/Logical/Program5/Variables.var
+$(AS_PROJECT_PATH)/Logical/Program5/Types.typ

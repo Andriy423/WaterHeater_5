@@ -1,0 +1,46 @@
+﻿@import "mixins.scss";
+#content_avalve_steam_NumericOutput8 {
+	@include elemAutoHeight(30);
+}
+#content_avalve_steam_NumericOutput8 {
+	@include elemTop(300);
+}
+#content_avalve_steam_NumericOutput8 {
+	@include elemLeft(360);
+}
+#content_avalve_steam_NumericOutput8 {
+	@include elemAutoWidth(79);
+}
+#content_avalve_steam_NumericOutput8 {
+		z-index: 0;
+}
+#content_avalve_steam_ToggleButton1 {
+	@include elemAutoHeight(30);
+}
+#content_avalve_steam_ToggleButton1 {
+	@include elemTop(300);
+}
+#content_avalve_steam_ToggleButton1 {
+	@include elemLeft(440);
+}
+#content_avalve_steam_ToggleButton1 {
+	@include elemAutoWidth(41);
+}
+#content_avalve_steam_ToggleButton1 {
+		z-index: 1;
+}
+#content_avalve_steam_ToggleButton3 {
+	@include elemAutoHeight(30);
+}
+#content_avalve_steam_ToggleButton3 {
+	@include elemTop(300);
+}
+#content_avalve_steam_ToggleButton3 {
+	@include elemLeft(320);
+}
+#content_avalve_steam_ToggleButton3 {
+	@include elemAutoWidth(41);
+}
+#content_avalve_steam_ToggleButton3 {
+		z-index: 2;
+}

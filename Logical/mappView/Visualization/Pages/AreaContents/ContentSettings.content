@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="content_settings" height="840" width="1380" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton1" top="45" left="35" width="130" height="65" zIndex="0" text="ToggleButton1" cornerRadius="3px" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton2" top="115" left="35" width="130" height="65" zIndex="1" text="ToggleButton2" cornerRadius="3px" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton3" top="185" left="35" width="130" height="65" zIndex="2" text="ToggleButton3" cornerRadius="3px" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton4" top="255" left="35" width="130" height="65" zIndex="3" text="ToggleButton4" cornerRadius="3px" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton5" top="325" left="35" width="130" height="65" zIndex="4" text="ToggleButton5" cornerRadius="3px" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton6" top="395" left="35" width="130" height="65" zIndex="5" text="ToggleButton6" cornerRadius="3px" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton7" top="465" left="35" width="130" height="65" zIndex="6" text="ToggleButton7" cornerRadius="3px" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton8" top="535" left="35" width="130" height="65" zIndex="7" text="ToggleButton8" cornerRadius="3px" />
+  </Widgets>
+</Content>

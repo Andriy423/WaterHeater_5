@@ -1,0 +1,22 @@
+WATCH Ver=2.00 PLCName=PLC1 CPUName=CPU TaskName=Program2 
+Position X=0 Y=0 Width=0 Height=0 TabWidth Name=250 Type=0 Scope=0 Force=0 Index=14 ASCIIString=0
+                                    name                                     type force                                                            value level type len format place expand specs
+                          BoxTriger_trig                                   F_TRIG    0 "                                                               *"    0   24    1    0    1    1         
+                                     CLK                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
+                                       Q                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
+                                       M                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
+                                OPC_push                                     BOOL    0 "                                                           FALSE"    0    1    1    2    1    0         
+                    OPC_sensorBoxAtEntry                                     BOOL    0 "                                                           FALSE"    0    1    1    2    1    0         
+                         PushTriger_trig                                   R_TRIG    0 "                                                               *"    0   24    1    0    1    1         
+                                     CLK                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
+                                       Q                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
+                                       M                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
+                        PlateTriger_trig                                   R_TRIG    0 "                                                               *"    0   24    1    0    1    1         
+                                     CLK                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
+                                       Q                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
+                                       M                                     BOOL    0 "                                                           FALSE"    1    1    1    2    0    0         
+                          OPC_elevatorUp                                     BOOL    0 "                                                           FALSE"    0    1    1    2    1    0         
+                            PlateCounter                                      INT    0 "                                                               0"    0    3    1   10    1    0         
+                                    STEP                                     DINT    0 "                                                               0"    0    4    1   10    1    0 e,0,ST_S
+
+                              BoxCounter                                      INT    0 "                                                               0"    0    3    1   10    1    0         

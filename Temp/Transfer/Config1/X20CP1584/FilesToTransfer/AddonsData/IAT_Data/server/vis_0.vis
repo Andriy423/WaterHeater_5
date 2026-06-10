@@ -1,0 +1,81 @@
+
+<vdef:Visualization id="vis_0" xmlns:vdef="http://www.br-automation.com/iat2015/visualizationDefinition/v2">
+  <StartPage pageRefId="page_main" />
+  <Pages>
+		<Page refId="page_main" />
+		<Page refId="page_settings" />
+		<Page refId="page_simulation" />
+  </Pages>
+  <Navigations>
+    <!--<Navigation refId="" />-->
+  </Navigations>  
+  <BindingsSets>
+		<!--<BindingsSet refId="" />-->
+		<BindingsSet refId="-1521072277" />
+		<BindingsSet refId="1168164559" />
+		<BindingsSet refId="448305378" />
+		<BindingsSet refId="216828230" />
+		<BindingsSet refId="-1425919785" />
+		<BindingsSet refId="-553879919" />
+		<BindingsSet refId="3900834" />
+		<BindingsSet refId="-1381580217" />
+		<BindingsSet refId="-30103680" />
+		<BindingsSet refId="1301583360" />
+		
+
+  </BindingsSets>
+  <EventBindingsSets>
+    <EventBindingsSet refId="1663785035" />
+  </EventBindingsSets>
+	<Dialogs>
+
+		<!--<Dialog refId="" />-->
+		<Dialog refId="dialog_heater" />
+		<Dialog refId="dialog_tank" />
+		<Dialog refId="dialog_avalve_steam" />
+		<Dialog refId="dialog_avalve_water" />
+		<Dialog refId="dialog_valve1" />
+		<Dialog refId="dialog_valve2" />
+		<Dialog refId="dialog_valve3" />
+		<Dialog refId="dialog_valve4" />
+		<Dialog refId="dialog_pump" />
+	</Dialogs>
+
+  <Contents>
+		<Content refId="content_main" />
+		<Content refId="content_heater" />
+		<Content refId="content_tank" />
+		<Content refId="content_avalve_steam" />
+		<Content refId="content_avalve_water" />
+		<Content refId="content_valve1" />
+		<Content refId="content_valve2" />
+		<Content refId="content_valve3" />
+		<Content refId="content_valve4" />
+		<Content refId="content_pump" />
+		
+  </Contents>
+  <SnippetsSets>
+    <!--<SnippetsSet refId=""/>-->
+  </SnippetsSets>
+  <ExpressionsSets>
+    <!--<ExpressionsSet refId=""/>-->
+  </ExpressionsSets>
+  <VariablesSets>
+    <!--<VariablesSet refId="" />-->
+  </VariablesSets>
+  <!--<StartTheme themeRefId="" />
+  <Themes>
+    <Theme refId=""/>
+  </Themes>-->
+  <Configurations>
+    <Configuration key="activityCount" value="false" />
+	  <Gestures>
+		  <!--<SystemGesture1 touchPoints="2" />
+		  <SystemGesture2 touchPoints="2" />
+		  <SystemGesture3 touchPoints="2" />-->
+	  </Gestures>
+    <VirtualKeyboards>
+      <!--<InputProcessing onKeyDown="true" />-->
+    </VirtualKeyboards> 
+  </Configurations>
+</vdef:Visualization>

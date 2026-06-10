@@ -1,0 +1,77 @@
+#content_navigation_NavigationButton2 {
+  top: 140px;
+  position: absolute;
+}
+
+#content_navigation_NavigationButton2 {
+  left: 0px;
+  position: absolute;
+}
+
+#content_navigation_NavigationButton2 {
+  width: 220px;
+}
+
+#content_navigation_NavigationButton2 {
+  height: 120px;
+}
+
+#content_navigation_NavigationButton2 {
+  z-index: 0;
+}
+
+#content_navigation_NavigationButton2 span {
+  font-size: 24px;
+}
+
+#content_navigation_NavigationButton3 {
+  top: 260px;
+  position: absolute;
+}
+
+#content_navigation_NavigationButton3 {
+  left: 0px;
+  position: absolute;
+}
+
+#content_navigation_NavigationButton3 {
+  width: 220px;
+}
+
+#content_navigation_NavigationButton3 {
+  height: 120px;
+}
+
+#content_navigation_NavigationButton3 {
+  z-index: 1;
+}
+
+#content_navigation_NavigationButton3 span {
+  font-size: 24px;
+}
+
+#content_navigation_NavigationButton4 {
+  top: 20px;
+  position: absolute;
+}
+
+#content_navigation_NavigationButton4 {
+  left: 0px;
+  position: absolute;
+}
+
+#content_navigation_NavigationButton4 {
+  width: 220px;
+}
+
+#content_navigation_NavigationButton4 {
+  height: 120px;
+}
+
+#content_navigation_NavigationButton4 {
+  z-index: 2;
+}
+
+#content_navigation_NavigationButton4 span {
+  font-size: 24px;
+}

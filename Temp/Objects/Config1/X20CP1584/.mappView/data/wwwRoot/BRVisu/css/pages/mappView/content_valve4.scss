@@ -1,0 +1,16 @@
+﻿@import "mixins.scss";
+#content_valve4_ToggleSwitch5 {
+	@include elemAutoHeight(30);
+}
+#content_valve4_ToggleSwitch5 {
+	@include elemTop(285);
+}
+#content_valve4_ToggleSwitch5 {
+	@include elemLeft(360);
+}
+#content_valve4_ToggleSwitch5 {
+	@include elemAutoWidth(81);
+}
+#content_valve4_ToggleSwitch5 {
+		z-index: 0;
+}

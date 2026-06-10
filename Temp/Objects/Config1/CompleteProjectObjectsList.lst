@@ -1,0 +1,993 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version="4.11.6.26 SP"?>
+<Objects>
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Package.pkg"
+    LogicalPath=""
+    Type="Package.ParentUnknown"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Global.typ"
+    LogicalPath="Global.typ"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Global.var"
+    LogicalPath="Global.var"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\Package.pkg"
+    LogicalPath="Libraries"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\operator\binary.lby"
+    LogicalPath="Libraries.operator"
+    Type="Library"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\operator\operator.fun"
+    LogicalPath="Libraries.operator.operator.fun"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\operator\operator.typ"
+    LogicalPath="Libraries.operator.operator.typ"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\operator\operator.var"
+    LogicalPath="Libraries.operator.operator.var"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\runtime\binary.lby"
+    LogicalPath="Libraries.runtime"
+    Type="Library"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\runtime\runtime.fun"
+    LogicalPath="Libraries.runtime.runtime.fun"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\runtime\runtime.typ"
+    LogicalPath="Libraries.runtime.runtime.typ"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\runtime\runtime.var"
+    LogicalPath="Libraries.runtime.runtime.var"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\astime\binary.lby"
+    LogicalPath="Libraries.astime"
+    Type="Library"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\astime\astime.fun"
+    LogicalPath="Libraries.astime.astime.fun"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\astime\astime.typ"
+    LogicalPath="Libraries.astime.astime.typ"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\astime\astime.var"
+    LogicalPath="Libraries.astime.astime.var"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\AsIecCon\binary.lby"
+    LogicalPath="Libraries.AsIecCon"
+    Type="Library"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\AsIecCon\AsIecCon.fun"
+    LogicalPath="Libraries.AsIecCon.AsIecCon.fun"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\AsIecCon\AsIecCon.typ"
+    LogicalPath="Libraries.AsIecCon.AsIecCon.typ"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\AsIecCon\AsIecCon.var"
+    LogicalPath="Libraries.AsIecCon.AsIecCon.var"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\standard\binary.lby"
+    LogicalPath="Libraries.standard"
+    Type="Library"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\standard\standard.fun"
+    LogicalPath="Libraries.standard.standard.fun"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\standard\standard.typ"
+    LogicalPath="Libraries.standard.standard.typ"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\standard\standard.var"
+    LogicalPath="Libraries.standard.standard.var"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\timer\ANSIC.lby"
+    LogicalPath="Libraries.timer"
+    Type="Library"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\timer\Types.typ"
+    LogicalPath="Libraries.timer.Types.typ"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\timer\Constants.var"
+    LogicalPath="Libraries.timer.Constants.var"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\timer\timer.fun"
+    LogicalPath="Libraries.timer.timer.fun"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\timer\TON_BREAKER.c"
+    LogicalPath="Libraries.timer.TON_BREAKER.c"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\trigger\ANSIC.lby"
+    LogicalPath="Libraries.trigger"
+    Type="Library"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\trigger\Types.typ"
+    LogicalPath="Libraries.trigger.Types.typ"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\trigger\Constants.var"
+    LogicalPath="Libraries.trigger.Constants.var"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\trigger\trigger.fun"
+    LogicalPath="Libraries.trigger.trigger.fun"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\trigger\EDGE_TRIG.c"
+    LogicalPath="Libraries.trigger.EDGE_TRIG.c"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\AsBrStr\binary.lby"
+    LogicalPath="Libraries.AsBrStr"
+    Type="Library"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\AsBrStr\AsBrStr.fun"
+    LogicalPath="Libraries.AsBrStr.AsBrStr.fun"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\AsBrStr\AsBrStr.typ"
+    LogicalPath="Libraries.AsBrStr.AsBrStr.typ"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\AsBrStr\AsBrStr.var"
+    LogicalPath="Libraries.AsBrStr.AsBrStr.var"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\FileIO\binary.lby"
+    LogicalPath="Libraries.FileIO"
+    Type="Library"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\FileIO\FileIO.fun"
+    LogicalPath="Libraries.FileIO.FileIO.fun"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\FileIO\FileIO.typ"
+    LogicalPath="Libraries.FileIO.FileIO.typ"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\FileIO\FileIO.var"
+    LogicalPath="Libraries.FileIO.FileIO.var"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\sys_lib\binary.lby"
+    LogicalPath="Libraries.sys_lib"
+    Type="Library"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\sys_lib\sys_lib.fun"
+    LogicalPath="Libraries.sys_lib.sys_lib.fun"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\sys_lib\sys_lib.typ"
+    LogicalPath="Libraries.sys_lib.sys_lib.typ"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\sys_lib\sys_lib.var"
+    LogicalPath="Libraries.sys_lib.sys_lib.var"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\Heater\ANSIC.lby"
+    LogicalPath="Libraries.Heater"
+    Type="Library"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\Heater\Signals.typ"
+    LogicalPath="Libraries.Heater.Signals.typ"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\Heater\Constants.var"
+    LogicalPath="Libraries.Heater.Constants.var"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\Heater\Heater.fun"
+    LogicalPath="Libraries.Heater.Heater.fun"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\Heater\DISignalHandling.c"
+    LogicalPath="Libraries.Heater.DISignalHandling.c"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\Heater\DOSignalHandling.c"
+    LogicalPath="Libraries.Heater.DOSignalHandling.c"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Libraries\Heater\AISignalHandling.c"
+    LogicalPath="Libraries.Heater.AISignalHandling.c"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Main\ANSIC.prg"
+    LogicalPath="Main"
+    Type="Program"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Main\Main.c"
+    LogicalPath="Main.Main.c"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Main\Types.typ"
+    LogicalPath="Main.Types.typ"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="true" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Main\Variables.var"
+    LogicalPath="Main.Variables.var"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="true" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Simulation\ANSIC.prg"
+    LogicalPath="Simulation"
+    Type="Program"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Simulation\Main.c"
+    LogicalPath="Simulation.Main.c"
+    Type="File"
+    LastWriteTime="134255716674134315"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Simulation\Types.typ"
+    LogicalPath="Simulation.Types.typ"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="true" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\Simulation\Variables.var"
+    LogicalPath="Simulation.Variables.var"
+    Type="File"
+    LastWriteTime="134251332913931888"
+    Private="true" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Package.pkg"
+    LogicalPath="mappView"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Layouts\Package.pkg"
+    LogicalPath="mappView.Layouts"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Widgets\Package.pkg"
+    LogicalPath="mappView.Widgets"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Resources\Package.pkg"
+    LogicalPath="mappView.Resources"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Resources\Texts\Package.pkg"
+    LogicalPath="mappView.Resources.Texts"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Resources\Snippets\Package.pkg"
+    LogicalPath="mappView.Resources.Snippets"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Resources\Themes\Package.pkg"
+    LogicalPath="mappView.Resources.Themes"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Resources\Media\Package.pkg"
+    LogicalPath="mappView.Resources.Media"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Resources\Media\drawingEmpty.svg"
+    LogicalPath="mappView.Resources.Media.drawingEmpty.svg"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Resources\Media\drawing.svg"
+    LogicalPath="mappView.Resources.Media.drawing.svg"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Resources\Media\MotorStoped.png"
+    LogicalPath="mappView.Resources.Media.MotorStoped.png"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Resources\Media\MWork.png"
+    LogicalPath="mappView.Resources.Media.MWork.png"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Resources\Media\svg (4).svg"
+    LogicalPath="mappView.Resources.Media.svg (4).svg"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Resources\Media\Vm_Empty.svg"
+    LogicalPath="mappView.Resources.Media.Vm_Empty.svg"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Package.pkg"
+    LogicalPath="mappView.Visualization"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Pages\Package.pkg"
+    LogicalPath="mappView.Visualization.Pages"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Pages\AreaContents\Package.pkg"
+    LogicalPath="mappView.Visualization.Pages.AreaContents"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Pages\AreaContents\ContentHeader.content"
+    LogicalPath="mappView.Visualization.Pages.AreaContents.ContentHeader.content"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Pages\AreaContents\ContentMain.content"
+    LogicalPath="mappView.Visualization.Pages.AreaContents.ContentMain.content"
+    Type="File"
+    LastWriteTime="134255708239633032"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Pages\AreaContents\ContentNavigation.content"
+    LogicalPath="mappView.Visualization.Pages.AreaContents.ContentNavigation.content"
+    Type="File"
+    LastWriteTime="134251356446733215"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Pages\AreaContents\ContentSettings.content"
+    LogicalPath="mappView.Visualization.Pages.AreaContents.ContentSettings.content"
+    Type="File"
+    LastWriteTime="134255634841459503"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Pages\AreaContents\ContentSimulation.content"
+    LogicalPath="mappView.Visualization.Pages.AreaContents.ContentSimulation.content"
+    Type="File"
+    LastWriteTime="134251366649048012"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Pages\PageMain\Package.pkg"
+    LogicalPath="mappView.Visualization.Pages.PageMain"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Pages\PageMain\Page.page"
+    LogicalPath="mappView.Visualization.Pages.PageMain.Page.page"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Pages\PageSettings\Package.pkg"
+    LogicalPath="mappView.Visualization.Pages.PageSettings"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Pages\PageSettings\Page.page"
+    LogicalPath="mappView.Visualization.Pages.PageSettings.Page.page"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Pages\PageSimulation\Package.pkg"
+    LogicalPath="mappView.Visualization.Pages.PageSimulation"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Pages\PageSimulation\Page.page"
+    LogicalPath="mappView.Visualization.Pages.PageSimulation.Page.page"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Variables\Package.pkg"
+    LogicalPath="mappView.Visualization.Variables"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Expressions\Package.pkg"
+    LogicalPath="mappView.Visualization.Expressions"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Layouts\Package.pkg"
+    LogicalPath="mappView.Visualization.Layouts"
+    Type="Package"
+    LastWriteTime="134255633952618562" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Layouts\Landscape16_9.layout"
+    LogicalPath="mappView.Visualization.Layouts.Landscape16_9.layout"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Layouts\Layout.layout"
+    LogicalPath="mappView.Visualization.Layouts.Layout.layout"
+    Type="File"
+    LastWriteTime="134255634843002695"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\Package.pkg"
+    LogicalPath="mappView.Visualization.Dialogs"
+    Type="Package"
+    LastWriteTime="134255652599748285" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\AreaContents\Package.pkg"
+    LogicalPath="mappView.Visualization.Dialogs.AreaContents"
+    Type="Package"
+    LastWriteTime="134255652726108125" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\AreaContents\ContentHeater.content"
+    LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentHeater.content"
+    Type="File"
+    LastWriteTime="134255695977037141"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\AreaContents\ContentTank.content"
+    LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentTank.content"
+    Type="File"
+    LastWriteTime="134255706554383687"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\AreaContents\ContentAValveSteam.content"
+    LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentAValveSteam.content"
+    Type="File"
+    LastWriteTime="134255683281607497"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\AreaContents\ContentAValveWater.content"
+    LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentAValveWater.content"
+    Type="File"
+    LastWriteTime="134255683282035741"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\AreaContents\ContentValve1.content"
+    LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentValve1.content"
+    Type="File"
+    LastWriteTime="134255677577124637"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\AreaContents\ContentValve2.content"
+    LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentValve2.content"
+    Type="File"
+    LastWriteTime="134255696734565874"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\AreaContents\ContentValve3.content"
+    LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentValve3.content"
+    Type="File"
+    LastWriteTime="134255678400008265"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\AreaContents\ContentValve4.content"
+    LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentValve4.content"
+    Type="File"
+    LastWriteTime="134255667588111373"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\AreaContents\ContentPump.content"
+    LogicalPath="mappView.Visualization.Dialogs.AreaContents.ContentPump.content"
+    Type="File"
+    LastWriteTime="134255694777197674"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\Heater\Package.pkg"
+    LogicalPath="mappView.Visualization.Dialogs.Heater"
+    Type="Package"
+    LastWriteTime="134255640697647664" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\Heater\Dialog.dialog"
+    LogicalPath="mappView.Visualization.Dialogs.Heater.Dialog.dialog"
+    Type="File"
+    LastWriteTime="134255657554583026"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\Tank\Package.pkg"
+    LogicalPath="mappView.Visualization.Dialogs.Tank"
+    Type="Package"
+    LastWriteTime="134255640394567675" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\Tank\Dialog.dialog"
+    LogicalPath="mappView.Visualization.Dialogs.Tank.Dialog.dialog"
+    Type="File"
+    LastWriteTime="134255647297620290"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\AValveSteam\Package.pkg"
+    LogicalPath="mappView.Visualization.Dialogs.AValveSteam"
+    Type="Package"
+    LastWriteTime="134255641292802269" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\AValveSteam\Dialog.dialog"
+    LogicalPath="mappView.Visualization.Dialogs.AValveSteam.Dialog.dialog"
+    Type="File"
+    LastWriteTime="134255658520882529"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\AValveWater\Package.pkg"
+    LogicalPath="mappView.Visualization.Dialogs.AValveWater"
+    Type="Package"
+    LastWriteTime="134255641306408993" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\AValveWater\Dialog.dialog"
+    LogicalPath="mappView.Visualization.Dialogs.AValveWater.Dialog.dialog"
+    Type="File"
+    LastWriteTime="134255660020805727"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\Valve1\Package.pkg"
+    LogicalPath="mappView.Visualization.Dialogs.Valve1"
+    Type="Package"
+    LastWriteTime="134255641322836199" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\Valve1\Dialog.dialog"
+    LogicalPath="mappView.Visualization.Dialogs.Valve1.Dialog.dialog"
+    Type="File"
+    LastWriteTime="134255660021258543"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\Valve2\Package.pkg"
+    LogicalPath="mappView.Visualization.Dialogs.Valve2"
+    Type="Package"
+    LastWriteTime="134255641343073837" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\Valve2\Dialog.dialog"
+    LogicalPath="mappView.Visualization.Dialogs.Valve2.Dialog.dialog"
+    Type="File"
+    LastWriteTime="134255660021707343"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\Valve3\Package.pkg"
+    LogicalPath="mappView.Visualization.Dialogs.Valve3"
+    Type="Package"
+    LastWriteTime="134255641418538901" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\Valve3\Dialog.dialog"
+    LogicalPath="mappView.Visualization.Dialogs.Valve3.Dialog.dialog"
+    Type="File"
+    LastWriteTime="134255660022156611"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\Valve4\Package.pkg"
+    LogicalPath="mappView.Visualization.Dialogs.Valve4"
+    Type="Package"
+    LastWriteTime="134255641425350153" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\Valve4\Dialog.dialog"
+    LogicalPath="mappView.Visualization.Dialogs.Valve4.Dialog.dialog"
+    Type="File"
+    LastWriteTime="134255660022615677"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\Pump\Package.pkg"
+    LogicalPath="mappView.Visualization.Dialogs.Pump"
+    Type="Package"
+    LastWriteTime="134255641431678686" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Dialogs\Pump\Dialog.dialog"
+    LogicalPath="mappView.Visualization.Dialogs.Pump.Dialog.dialog"
+    Type="File"
+    LastWriteTime="134255660023064527"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Resources\Package.pkg"
+    LogicalPath="mappView.Visualization.Resources"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Resources\Texts\Package.pkg"
+    LogicalPath="mappView.Visualization.Resources.Texts"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Logical\mappView\Visualization\Resources\Snippets\Package.pkg"
+    LogicalPath="mappView.Visualization.Resources.Snippets"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\Config.pkg"
+    LogicalPath="Config1"
+    Type="Configuration.ParentUnknown"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\Hardware.hw"
+    LogicalPath="Config1.Hardware.hw"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\Hardware.hwl"
+    LogicalPath="Config1.Hardware.hwl"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\Cpu.pkg"
+    LogicalPath="Config1.X20CP1584"
+    Type="Cpu"
+    LastWriteTime="134255716314563274" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\Cpu.sw"
+    LogicalPath="Config1.X20CP1584.Cpu.sw"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\Cpu.per"
+    LogicalPath="Config1.X20CP1584.Cpu.per"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\IoMap.iom"
+    LogicalPath="Config1.X20CP1584.IoMap.iom"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\PvMap.vvm"
+    LogicalPath="Config1.X20CP1584.PvMap.vvm"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\Connectivity\Package.pkg"
+    LogicalPath="Config1.X20CP1584.Connectivity"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\Connectivity\OpcUA\Package.pkg"
+    LogicalPath="Config1.X20CP1584.Connectivity.OpcUA"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\Connectivity\OpcUA\OpcUaMap.uad"
+    LogicalPath="Config1.X20CP1584.Connectivity.OpcUA.OpcUaMap.uad"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\TextSystem\Package.pkg"
+    LogicalPath="Config1.X20CP1584.TextSystem"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\UnitSystem\Package.pkg"
+    LogicalPath="Config1.X20CP1584.UnitSystem"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\AccessAndSecurity\Package.pkg"
+    LogicalPath="Config1.X20CP1584.AccessAndSecurity"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\AccessAndSecurity\UserRoleSystem\Package.pkg"
+    LogicalPath="Config1.X20CP1584.AccessAndSecurity.UserRoleSystem"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\AccessAndSecurity\UserRoleSystem\Role.role"
+    LogicalPath="Config1.X20CP1584.AccessAndSecurity.UserRoleSystem.Role.role"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\AccessAndSecurity\UserRoleSystem\User.user"
+    LogicalPath="Config1.X20CP1584.AccessAndSecurity.UserRoleSystem.User.user"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\AccessAndSecurity\CertificateStore\Package.pkg"
+    LogicalPath="Config1.X20CP1584.AccessAndSecurity.CertificateStore"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\AccessAndSecurity\CertificateStore\OwnCertificates\Package.pkg"
+    LogicalPath="Config1.X20CP1584.AccessAndSecurity.CertificateStore.OwnCertificates"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\AccessAndSecurity\CertificateStore\OwnCertificates\Certificates\Package.pkg"
+    LogicalPath="Config1.X20CP1584.AccessAndSecurity.CertificateStore.OwnCertificates.Certificates"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\AccessAndSecurity\CertificateStore\OwnCertificates\PrivateKeys\Package.pkg"
+    LogicalPath="Config1.X20CP1584.AccessAndSecurity.CertificateStore.OwnCertificates.PrivateKeys"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\AccessAndSecurity\CertificateStore\ThirdPartyCertificates\Package.pkg"
+    LogicalPath="Config1.X20CP1584.AccessAndSecurity.CertificateStore.ThirdPartyCertificates"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\AccessAndSecurity\CertificateStore\ThirdPartyCertificates\SoftwareCertificates\Package.pkg"
+    LogicalPath="Config1.X20CP1584.AccessAndSecurity.CertificateStore.ThirdPartyCertificates.SoftwareCertificates"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\AccessAndSecurity\CertificateStore\CertificateRevocationLists\Package.pkg"
+    LogicalPath="Config1.X20CP1584.AccessAndSecurity.CertificateStore.CertificateRevocationLists"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\AccessAndSecurity\CertificateStore\CertificateSigningRequests\Package.pkg"
+    LogicalPath="Config1.X20CP1584.AccessAndSecurity.CertificateStore.CertificateSigningRequests"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\AccessAndSecurity\TransportLayerSecurity\Package.pkg"
+    LogicalPath="Config1.X20CP1584.AccessAndSecurity.TransportLayerSecurity"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\AccessAndSecurity\Firewall\Package.pkg"
+    LogicalPath="Config1.X20CP1584.AccessAndSecurity.Firewall"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\AccessAndSecurity\Firewall\Rules.firewallRules"
+    LogicalPath="Config1.X20CP1584.AccessAndSecurity.Firewall.Rules.firewallRules"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappControl\Package.pkg"
+    LogicalPath="Config1.X20CP1584.mappControl"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappMotion\Package.pkg"
+    LogicalPath="Config1.X20CP1584.mappMotion"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappServices\Package.pkg"
+    LogicalPath="Config1.X20CP1584.mappServices"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappSafety\Package.pkg"
+    LogicalPath="Config1.X20CP1584.mappSafety"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappSafety\SafeApplication\Package.pkg"
+    LogicalPath="Config1.X20CP1584.mappSafety.SafeApplication"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappSafety\SafeCommissioning\Package.pkg"
+    LogicalPath="Config1.X20CP1584.mappSafety.SafeCommissioning"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\Package.pkg"
+    LogicalPath="Config1.X20CP1584.mappView"
+    Type="Package"
+    LastWriteTime="134255688577443908" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\Config.mappviewcfg"
+    LogicalPath="Config1.X20CP1584.mappView.Config.mappviewcfg"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\Visualizat.vis"
+    LogicalPath="Config1.X20CP1584.mappView.Visualizat.vis"
+    Type="File"
+    LastWriteTime="134255688925266148"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\content_main.binding"
+    LogicalPath="Config1.X20CP1584.mappView.content_main.binding"
+    Type="File"
+    LastWriteTime="134255705137273647"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\content_main.eventbinding"
+    LogicalPath="Config1.X20CP1584.mappView.content_main.eventbinding"
+    Type="File"
+    LastWriteTime="134255665487438537"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\content_valve4.binding"
+    LogicalPath="Config1.X20CP1584.mappView.content_valve4.binding"
+    Type="File"
+    LastWriteTime="134255667588141294"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\content_valve1.binding"
+    LogicalPath="Config1.X20CP1584.mappView.content_valve1.binding"
+    Type="File"
+    LastWriteTime="134255677577124637"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\content_valve2.binding"
+    LogicalPath="Config1.X20CP1584.mappView.content_valve2.binding"
+    Type="File"
+    LastWriteTime="134255678229844442"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\content_valve3.binding"
+    LogicalPath="Config1.X20CP1584.mappView.content_valve3.binding"
+    Type="File"
+    LastWriteTime="134255678400008265"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\content_pump.binding"
+    LogicalPath="Config1.X20CP1584.mappView.content_pump.binding"
+    Type="File"
+    LastWriteTime="134255694777237291"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\content_avalve_steam.binding"
+    LogicalPath="Config1.X20CP1584.mappView.content_avalve_steam.binding"
+    Type="File"
+    LastWriteTime="134255683281617209"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\content_avalve_water.binding"
+    LogicalPath="Config1.X20CP1584.mappView.content_avalve_water.binding"
+    Type="File"
+    LastWriteTime="134255683282035741"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\content_tank.binding"
+    LogicalPath="Config1.X20CP1584.mappView.content_tank.binding"
+    Type="File"
+    LastWriteTime="134255706554383687"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\content_heater.binding"
+    LogicalPath="Config1.X20CP1584.mappView.content_heater.binding"
+    Type="File"
+    LastWriteTime="134255695823278299"
+    Private="false" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappVision\Package.pkg"
+    LogicalPath="Config1.X20CP1584.mappVision"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappCockpit\Package.pkg"
+    LogicalPath="Config1.X20CP1584.mappCockpit"
+    Type="Package"
+    LastWriteTime="134251315840000000" />
+  <Object
+    Path="C:\projects\WaterHeater_3-main\Physical\Config1\Hardware.jpg"
+    LogicalPath="Config1.Hardware.jpg"
+    Type="File"
+    LastWriteTime="134251315840000000"
+    Private="false" />
+</Objects>

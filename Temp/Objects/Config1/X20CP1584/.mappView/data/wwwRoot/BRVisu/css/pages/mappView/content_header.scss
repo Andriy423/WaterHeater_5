@@ -1,0 +1,16 @@
+﻿@import "mixins.scss";
+#content_header_DateTimeOutput1 {
+	@include elemTop(5);
+}
+#content_header_DateTimeOutput1 {
+	@include elemLeft(135);
+}
+#content_header_DateTimeOutput1 {
+	@include elemAutoWidth(280);
+}
+#content_header_DateTimeOutput1 {
+	@include elemAutoHeight(50);
+}
+#content_header_DateTimeOutput1 {
+		z-index: 0;
+}

@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="content_avalve_water" height="600" width="800" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput7" top="300" left="360" width="79" zIndex="0" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton2" top="300" left="440" width="41" zIndex="1" text="+" />
+    <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton4" top="300" left="320" width="41" zIndex="2" text="-" />
+  </Widgets>
+</Content>

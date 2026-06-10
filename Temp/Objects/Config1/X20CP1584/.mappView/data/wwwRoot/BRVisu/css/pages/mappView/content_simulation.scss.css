@@ -1,0 +1,81 @@
+#content_simulation_ToggleButton1 {
+  height: 30px;
+}
+
+#content_simulation_ToggleButton1 {
+  top: 55px;
+  position: absolute;
+}
+
+#content_simulation_ToggleButton1 {
+  left: 70px;
+  position: absolute;
+}
+
+#content_simulation_ToggleButton1 {
+  width: 125px;
+}
+
+#content_simulation_ToggleButton1 {
+  z-index: 0;
+}
+
+#content_simulation_ToggleButton1:not(.disabled):not(.active):not(.checked) {
+  background-color: #ff8080;
+}
+
+#content_simulation_ToggleButton1.active:not(.disabled):not(.editMode) {
+  background-color: #dbdbdb;
+}
+
+#content_simulation_ToggleButton1.checked:not(.active):not(.disabled) {
+  background-color: #80ff80;
+}
+
+#content_simulation_NumericInput1 {
+  height: 30px;
+}
+
+#content_simulation_NumericInput1 {
+  top: 180px;
+  position: absolute;
+}
+
+#content_simulation_NumericInput1 {
+  left: 70px;
+  position: absolute;
+}
+
+#content_simulation_NumericInput1 {
+  width: 150px;
+}
+
+#content_simulation_NumericInput1 {
+  z-index: 1;
+}
+
+#content_simulation_Label1 {
+  height: 30px;
+}
+
+#content_simulation_Label1 {
+  top: 150px;
+  position: absolute;
+}
+
+#content_simulation_Label1 {
+  left: 55px;
+  position: absolute;
+}
+
+#content_simulation_Label1 {
+  width: 180px;
+}
+
+#content_simulation_Label1 {
+  z-index: 2;
+}
+
+#content_simulation_Label1 {
+  font-size: 18px;
+}

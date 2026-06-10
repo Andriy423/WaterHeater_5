@@ -1,0 +1,50 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="content_main" height="840" width="1380" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.GroupBox" id="GroupBox1" top="20" left="20" width="1340" height="800" zIndex="0">
+      <Widgets>
+        <Widget xsi:type="widgets.brease.ProgressBar" id="ProgressBar1" top="424" left="594" width="216" height="265" zIndex="0" orientation="BottomToTop" barColor="rgba(135, 206, 235, 1)" />
+        <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse1" top="379" left="614" width="40" height="40" zIndex="1" backColor="rgba(0, 192, 0, 1)" />
+        <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle1" top="579" left="389" width="11" height="59" zIndex="2" backColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse3" top="609" left="389" width="60" height="60" zIndex="3" backColor="rgba(255, 255, 255, 1)" />
+        <Widget xsi:type="widgets.brease.Line" id="Line1" zIndex="4" x1="1259" x2="1304" y1="239" y2="239" lineColor="rgba(255, 0, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Line" id="Line2" zIndex="5" x1="1259" x2="1304" y1="339" y2="339" lineColor="rgba(0, 0, 255, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Line" id="Line3" zIndex="6" x1="779" x2="879" y1="334" y2="334" lineColor="rgba(0, 192, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Line" id="Line4" zIndex="7" x1="779" x2="779" y1="424" y2="334" lineColor="rgba(0, 192, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Line" id="Line5" zIndex="8" x1="449" x2="594" y1="639" y2="639" lineColor="rgba(0, 192, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList1" top="619" left="399" width="40" height="40" zIndex="9" imageList="['MotorStoped.png', 'MWork.png']" imagePrefix="Media/" />
+        <Widget xsi:type="widgets.brease.Rectangle" id="Rectangle2" top="199" left="1020" width="120" height="180" zIndex="10" backColor="rgba(255, 128, 128, 1)" />
+        <Widget xsi:type="widgets.brease.Line" id="Line9" zIndex="11" x1="-1265" x2="-1060" y1="779" y2="779" lineColor="rgba(0, 192, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Line" id="Line10" zIndex="12" x1="-1145" x2="-940" y1="719" y2="719" lineColor="rgba(0, 192, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Line" id="Line11" zIndex="13" x1="-1145" x2="-940" y1="719" y2="719" lineColor="rgba(0, 192, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Line" id="Line6" zIndex="14" x1="259" x2="399" y1="579" y2="579" lineColor="rgba(0, 192, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Line" id="Line7" zIndex="15" x1="19" x2="79" y1="479" y2="479" lineColor="rgba(0, 192, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Line" id="Line8" zIndex="16" x1="199" x2="199" y1="479" y2="579" lineColor="rgba(0, 192, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.ImageList" id="ImageList2" top="379" left="679" width="40" height="40" zIndex="17" imageList="['MotorStoped.png', 'MWork.png']" imagePrefix="Media/" />
+        <Widget xsi:type="widgets.brease.Image" id="Image1" top="519" left="599" width="201" height="140" zIndex="18" image="Media/svg%20(4).svg" />
+        <Widget xsi:type="widgets.brease.Line" id="Line12" zIndex="19" x1="699" x2="699" y1="419" y2="632" lineColor="rgba(0, 0, 0, 1)" lineWidth="3px" opacity="0.5" />
+        <Widget xsi:type="widgets.brease.Image" id="Image2" top="319" left="879" width="40" height="30" zIndex="20" image="Media/Vm_Empty.svg" />
+        <Widget xsi:type="widgets.brease.Line" id="Line13" zIndex="21" x1="919" x2="1019" y1="334" y2="334" lineColor="rgba(0, 192, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Image" id="Image3" top="459" left="79" width="40" height="30" zIndex="22" image="Media/Vm_Empty.svg" />
+        <Widget xsi:type="widgets.brease.Image" id="Image4" top="559" left="79" width="40" height="30" zIndex="23" image="Media/Vm_Empty.svg" />
+        <Widget xsi:type="widgets.brease.Image" id="Image5" top="559" left="219" width="40" height="30" zIndex="24" image="Media/Vm_Empty.svg" />
+        <Widget xsi:type="widgets.brease.Line" id="Line14" zIndex="25" x1="-481" x2="-341" y1="959" y2="959" lineColor="rgba(0, 192, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Line" id="Line15" zIndex="26" x1="119" x2="219" y1="579" y2="579" lineColor="rgba(0, 192, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Line" id="Line16" zIndex="27" x1="19" x2="79" y1="579" y2="579" lineColor="rgba(0, 192, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Line" id="Line17" zIndex="28" x1="119" x2="199" y1="479" y2="479" lineColor="rgba(0, 192, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Image" id="Image6" top="219" left="1219" width="40" height="30" zIndex="29" image="Media/Vm_Empty.svg" />
+        <Widget xsi:type="widgets.brease.Image" id="Image7" top="319" left="1219" width="40" height="30" zIndex="30" image="Media/Vm_Empty.svg" />
+        <Widget xsi:type="widgets.brease.Line" id="Line18" zIndex="31" x1="1139" x2="1219" y1="239" y2="239" lineColor="rgba(255, 0, 0, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Line" id="Line19" zIndex="32" x1="1139" x2="1219" y1="339" y2="339" lineColor="rgba(0, 0, 255, 1)" lineWidth="4px" />
+        <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse2" top="379" left="614" width="40" height="40" zIndex="33" backColor="rgba(255, 0, 0, 1)" visible="false" />
+        <Widget xsi:type="widgets.brease.Label" id="Label1" top="189" left="1199" zIndex="34" text="Steam" borderWidth="0px" fontSize="18px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label2" top="289" left="1184" width="106" zIndex="35" text="Cold water" borderWidth="0px" fontSize="18px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label9" top="429" left="54" width="96" zIndex="36" text="Valve 4" borderWidth="0px" fontSize="18px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label10" top="529" left="54" width="96" zIndex="37" text="Valve 3" borderWidth="0px" fontSize="18px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label11" top="529" left="194" width="96" zIndex="38" text="Valve 2" borderWidth="0px" fontSize="18px" />
+        <Widget xsi:type="widgets.brease.Label" id="Label12" top="289" left="854" width="96" zIndex="39" text="Valve 1" borderWidth="0px" fontSize="18px" />
+        <Widget xsi:type="widgets.brease.ToggleButton" id="ToggleButton1" top="34" left="24" zIndex="40" mouseDownText="Auto" text="Manual" />
+      </Widgets>
+    </Widget>
+  </Widgets>
+</Content>

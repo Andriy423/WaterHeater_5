@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9"?>
+<State Top="0" Left="0" Width="0" Height="0" WindowState="Normal" xmlns="http://br-automation.co.at/AS/State">
+  <TextEdit ID="C:\projects\WaterHeater_3-main\Logical\Simulation\Main.c" CaretLine="143" CaretColumn="37" FirstVisibleLine="115">
+    <Bookmarks />
+  </TextEdit>
+  <TextEdit ID="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\Visualizat.vis" CaretLine="15" CaretColumn="37" FirstVisibleLine="1">
+    <Bookmarks />
+  </TextEdit>
+  <TextEdit ID="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\content_valve4.binding" CaretLine="2" CaretColumn="40" FirstVisibleLine="1">
+    <Bookmarks />
+  </TextEdit>
+  <TextEdit ID="C:\projects\WaterHeater_3-main\Physical\Config1\X20CP1584\mappView\content_main.binding" CaretLine="15" CaretColumn="1" FirstVisibleLine="1">
+    <Bookmarks />
+  </TextEdit>
+</State>

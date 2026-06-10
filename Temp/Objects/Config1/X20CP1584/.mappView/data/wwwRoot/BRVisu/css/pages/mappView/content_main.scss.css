@@ -1,0 +1,809 @@
+#content_main_GroupBox1 {
+  top: 20px;
+  position: absolute;
+}
+
+#content_main_GroupBox1 {
+  left: 20px;
+  position: absolute;
+}
+
+#content_main_GroupBox1 {
+  width: 1340px;
+}
+
+#content_main_GroupBox1 {
+  height: 800px;
+}
+
+#content_main_GroupBox1 {
+  z-index: 0;
+}
+
+#content_main_ProgressBar1 {
+  top: 424px;
+  position: absolute;
+}
+
+#content_main_ProgressBar1 {
+  left: 594px;
+  position: absolute;
+}
+
+#content_main_ProgressBar1 {
+  width: 216px;
+}
+
+#content_main_ProgressBar1 {
+  height: 265px;
+}
+
+#content_main_ProgressBar1 {
+  z-index: 0;
+}
+
+#content_main_ProgressBar1 .pb-progress {
+  background-color: skyblue;
+}
+
+#content_main_Ellipse1 {
+  top: 379px;
+  position: absolute;
+}
+
+#content_main_Ellipse1 {
+  left: 614px;
+  position: absolute;
+}
+
+#content_main_Ellipse1 {
+  width: 40px;
+}
+
+#content_main_Ellipse1 {
+  height: 40px;
+}
+
+#content_main_Ellipse1 {
+  z-index: 1;
+}
+
+#content_main_Ellipse1 {
+  background-color: #00c000;
+}
+
+#content_main_Rectangle1 {
+  top: 579px;
+  position: absolute;
+}
+
+#content_main_Rectangle1 {
+  left: 389px;
+  position: absolute;
+}
+
+#content_main_Rectangle1 {
+  width: 11px;
+}
+
+#content_main_Rectangle1 {
+  height: 59px;
+}
+
+#content_main_Rectangle1 {
+  z-index: 2;
+}
+
+#content_main_Rectangle1 {
+  background-color: white;
+}
+
+#content_main_Ellipse3 {
+  top: 609px;
+  position: absolute;
+}
+
+#content_main_Ellipse3 {
+  left: 389px;
+  position: absolute;
+}
+
+#content_main_Ellipse3 {
+  width: 60px;
+}
+
+#content_main_Ellipse3 {
+  height: 60px;
+}
+
+#content_main_Ellipse3 {
+  z-index: 3;
+}
+
+#content_main_Ellipse3 {
+  background-color: white;
+}
+
+#content_main_Line1 {
+  z-index: 4;
+}
+
+#content_main_Line1 line {
+  stroke: red;
+}
+
+#content_main_Line1 line {
+  stroke-width: 4px;
+}
+
+#content_main_Line2 {
+  z-index: 5;
+}
+
+#content_main_Line2 line {
+  stroke: blue;
+}
+
+#content_main_Line2 line {
+  stroke-width: 4px;
+}
+
+#content_main_Line3 {
+  z-index: 6;
+}
+
+#content_main_Line3 line {
+  stroke: #00c000;
+}
+
+#content_main_Line3 line {
+  stroke-width: 4px;
+}
+
+#content_main_Line4 {
+  z-index: 7;
+}
+
+#content_main_Line4 line {
+  stroke: #00c000;
+}
+
+#content_main_Line4 line {
+  stroke-width: 4px;
+}
+
+#content_main_Line5 {
+  z-index: 8;
+}
+
+#content_main_Line5 line {
+  stroke: #00c000;
+}
+
+#content_main_Line5 line {
+  stroke-width: 4px;
+}
+
+#content_main_ImageList1 {
+  top: 619px;
+  position: absolute;
+}
+
+#content_main_ImageList1 {
+  left: 399px;
+  position: absolute;
+}
+
+#content_main_ImageList1 {
+  width: 40px;
+}
+
+#content_main_ImageList1 {
+  height: 40px;
+}
+
+#content_main_ImageList1 {
+  z-index: 9;
+}
+
+#content_main_Rectangle2 {
+  top: 199px;
+  position: absolute;
+}
+
+#content_main_Rectangle2 {
+  left: 1020px;
+  position: absolute;
+}
+
+#content_main_Rectangle2 {
+  width: 120px;
+}
+
+#content_main_Rectangle2 {
+  height: 180px;
+}
+
+#content_main_Rectangle2 {
+  z-index: 10;
+}
+
+#content_main_Rectangle2 {
+  background-color: #ff8080;
+}
+
+#content_main_Line9 {
+  z-index: 11;
+}
+
+#content_main_Line9 line {
+  stroke: #00c000;
+}
+
+#content_main_Line9 line {
+  stroke-width: 4px;
+}
+
+#content_main_Line10 {
+  z-index: 12;
+}
+
+#content_main_Line10 line {
+  stroke: #00c000;
+}
+
+#content_main_Line10 line {
+  stroke-width: 4px;
+}
+
+#content_main_Line11 {
+  z-index: 13;
+}
+
+#content_main_Line11 line {
+  stroke: #00c000;
+}
+
+#content_main_Line11 line {
+  stroke-width: 4px;
+}
+
+#content_main_Line6 {
+  z-index: 14;
+}
+
+#content_main_Line6 line {
+  stroke: #00c000;
+}
+
+#content_main_Line6 line {
+  stroke-width: 4px;
+}
+
+#content_main_Line7 {
+  z-index: 15;
+}
+
+#content_main_Line7 line {
+  stroke: #00c000;
+}
+
+#content_main_Line7 line {
+  stroke-width: 4px;
+}
+
+#content_main_Line8 {
+  z-index: 16;
+}
+
+#content_main_Line8 line {
+  stroke: #00c000;
+}
+
+#content_main_Line8 line {
+  stroke-width: 4px;
+}
+
+#content_main_ImageList2 {
+  top: 379px;
+  position: absolute;
+}
+
+#content_main_ImageList2 {
+  left: 679px;
+  position: absolute;
+}
+
+#content_main_ImageList2 {
+  width: 40px;
+}
+
+#content_main_ImageList2 {
+  height: 40px;
+}
+
+#content_main_ImageList2 {
+  z-index: 17;
+}
+
+#content_main_Image1 {
+  top: 519px;
+  position: absolute;
+}
+
+#content_main_Image1 {
+  left: 599px;
+  position: absolute;
+}
+
+#content_main_Image1 {
+  width: 201px;
+}
+
+#content_main_Image1 {
+  height: 140px;
+}
+
+#content_main_Image1 {
+  z-index: 18;
+}
+
+#content_main_Line12 {
+  z-index: 19;
+}
+
+#content_main_Line12 line {
+  stroke: black;
+}
+
+#content_main_Line12 line {
+  stroke-width: 3px;
+}
+
+#content_main_Line12 line {
+  opacity: 0.5;
+}
+
+#content_main_Image2 {
+  top: 319px;
+  position: absolute;
+}
+
+#content_main_Image2 {
+  left: 879px;
+  position: absolute;
+}
+
+#content_main_Image2 {
+  width: 40px;
+}
+
+#content_main_Image2 {
+  height: 30px;
+}
+
+#content_main_Image2 {
+  z-index: 20;
+}
+
+#content_main_Line13 {
+  z-index: 21;
+}
+
+#content_main_Line13 line {
+  stroke: #00c000;
+}
+
+#content_main_Line13 line {
+  stroke-width: 4px;
+}
+
+#content_main_Image3 {
+  top: 459px;
+  position: absolute;
+}
+
+#content_main_Image3 {
+  left: 79px;
+  position: absolute;
+}
+
+#content_main_Image3 {
+  width: 40px;
+}
+
+#content_main_Image3 {
+  height: 30px;
+}
+
+#content_main_Image3 {
+  z-index: 22;
+}
+
+#content_main_Image4 {
+  top: 559px;
+  position: absolute;
+}
+
+#content_main_Image4 {
+  left: 79px;
+  position: absolute;
+}
+
+#content_main_Image4 {
+  width: 40px;
+}
+
+#content_main_Image4 {
+  height: 30px;
+}
+
+#content_main_Image4 {
+  z-index: 23;
+}
+
+#content_main_Image5 {
+  top: 559px;
+  position: absolute;
+}
+
+#content_main_Image5 {
+  left: 219px;
+  position: absolute;
+}
+
+#content_main_Image5 {
+  width: 40px;
+}
+
+#content_main_Image5 {
+  height: 30px;
+}
+
+#content_main_Image5 {
+  z-index: 24;
+}
+
+#content_main_Line14 {
+  z-index: 25;
+}
+
+#content_main_Line14 line {
+  stroke: #00c000;
+}
+
+#content_main_Line14 line {
+  stroke-width: 4px;
+}
+
+#content_main_Line15 {
+  z-index: 26;
+}
+
+#content_main_Line15 line {
+  stroke: #00c000;
+}
+
+#content_main_Line15 line {
+  stroke-width: 4px;
+}
+
+#content_main_Line16 {
+  z-index: 27;
+}
+
+#content_main_Line16 line {
+  stroke: #00c000;
+}
+
+#content_main_Line16 line {
+  stroke-width: 4px;
+}
+
+#content_main_Line17 {
+  z-index: 28;
+}
+
+#content_main_Line17 line {
+  stroke: #00c000;
+}
+
+#content_main_Line17 line {
+  stroke-width: 4px;
+}
+
+#content_main_Image6 {
+  top: 219px;
+  position: absolute;
+}
+
+#content_main_Image6 {
+  left: 1219px;
+  position: absolute;
+}
+
+#content_main_Image6 {
+  width: 40px;
+}
+
+#content_main_Image6 {
+  height: 30px;
+}
+
+#content_main_Image6 {
+  z-index: 29;
+}
+
+#content_main_Image7 {
+  top: 319px;
+  position: absolute;
+}
+
+#content_main_Image7 {
+  left: 1219px;
+  position: absolute;
+}
+
+#content_main_Image7 {
+  width: 40px;
+}
+
+#content_main_Image7 {
+  height: 30px;
+}
+
+#content_main_Image7 {
+  z-index: 30;
+}
+
+#content_main_Line18 {
+  z-index: 31;
+}
+
+#content_main_Line18 line {
+  stroke: red;
+}
+
+#content_main_Line18 line {
+  stroke-width: 4px;
+}
+
+#content_main_Line19 {
+  z-index: 32;
+}
+
+#content_main_Line19 line {
+  stroke: blue;
+}
+
+#content_main_Line19 line {
+  stroke-width: 4px;
+}
+
+#content_main_Ellipse2 {
+  top: 379px;
+  position: absolute;
+}
+
+#content_main_Ellipse2 {
+  left: 614px;
+  position: absolute;
+}
+
+#content_main_Ellipse2 {
+  width: 40px;
+}
+
+#content_main_Ellipse2 {
+  height: 40px;
+}
+
+#content_main_Ellipse2 {
+  z-index: 33;
+}
+
+#content_main_Ellipse2 {
+  background-color: red;
+}
+
+#content_main_Label1 {
+  width: 80px;
+}
+
+#content_main_Label1 {
+  height: 30px;
+}
+
+#content_main_Label1 {
+  top: 189px;
+  position: absolute;
+}
+
+#content_main_Label1 {
+  left: 1199px;
+  position: absolute;
+}
+
+#content_main_Label1 {
+  z-index: 34;
+}
+
+#content_main_Label1 {
+  border-width: 0px;
+}
+
+#content_main_Label1 {
+  font-size: 18px;
+}
+
+#content_main_Label2 {
+  height: 30px;
+}
+
+#content_main_Label2 {
+  top: 289px;
+  position: absolute;
+}
+
+#content_main_Label2 {
+  left: 1184px;
+  position: absolute;
+}
+
+#content_main_Label2 {
+  width: 106px;
+}
+
+#content_main_Label2 {
+  z-index: 35;
+}
+
+#content_main_Label2 {
+  border-width: 0px;
+}
+
+#content_main_Label2 {
+  font-size: 18px;
+}
+
+#content_main_Label9 {
+  height: 30px;
+}
+
+#content_main_Label9 {
+  top: 429px;
+  position: absolute;
+}
+
+#content_main_Label9 {
+  left: 54px;
+  position: absolute;
+}
+
+#content_main_Label9 {
+  width: 96px;
+}
+
+#content_main_Label9 {
+  z-index: 36;
+}
+
+#content_main_Label9 {
+  border-width: 0px;
+}
+
+#content_main_Label9 {
+  font-size: 18px;
+}
+
+#content_main_Label10 {
+  height: 30px;
+}
+
+#content_main_Label10 {
+  top: 529px;
+  position: absolute;
+}
+
+#content_main_Label10 {
+  left: 54px;
+  position: absolute;
+}
+
+#content_main_Label10 {
+  width: 96px;
+}
+
+#content_main_Label10 {
+  z-index: 37;
+}
+
+#content_main_Label10 {
+  border-width: 0px;
+}
+
+#content_main_Label10 {
+  font-size: 18px;
+}
+
+#content_main_Label11 {
+  height: 30px;
+}
+
+#content_main_Label11 {
+  top: 529px;
+  position: absolute;
+}
+
+#content_main_Label11 {
+  left: 194px;
+  position: absolute;
+}
+
+#content_main_Label11 {
+  width: 96px;
+}
+
+#content_main_Label11 {
+  z-index: 38;
+}
+
+#content_main_Label11 {
+  border-width: 0px;
+}
+
+#content_main_Label11 {
+  font-size: 18px;
+}
+
+#content_main_Label12 {
+  height: 30px;
+}
+
+#content_main_Label12 {
+  top: 289px;
+  position: absolute;
+}
+
+#content_main_Label12 {
+  left: 854px;
+  position: absolute;
+}
+
+#content_main_Label12 {
+  width: 96px;
+}
+
+#content_main_Label12 {
+  z-index: 39;
+}
+
+#content_main_Label12 {
+  border-width: 0px;
+}
+
+#content_main_Label12 {
+  font-size: 18px;
+}
+
+#content_main_ToggleButton1 {
+  width: 100px;
+}
+
+#content_main_ToggleButton1 {
+  height: 30px;
+}
+
+#content_main_ToggleButton1 {
+  top: 34px;
+  position: absolute;
+}
+
+#content_main_ToggleButton1 {
+  left: 24px;
+  position: absolute;
+}
+
+#content_main_ToggleButton1 {
+  z-index: 40;
+}

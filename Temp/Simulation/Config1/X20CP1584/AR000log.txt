@@ -1,0 +1,21 @@
+Wed Jun 10 16:28:21 2026
+COPYRIGHT (C) B&R Industrial Automation GmbH
+
+Wed Jun 10 16:28:21 2026
+No ARsim registration found!
+
+Wed Jun 10 16:28:21 2026
+InstanceName: 000035a11a7cca52
+
+Wed Jun 10 16:28:21 2026
+WorkingDirectory: C:\projects\WaterHeater_3-main\Temp\Simulation\Config1\X20CP1584\
+
+Wed Jun 10 16:28:21 2026
+COMMAND_COLDSTART
+
+Wed Jun 10 16:28:23 2026
+Version: B4.92
+
+Wed Jun 10 16:28:24 2026
+COMMAND_TERMINATE
+

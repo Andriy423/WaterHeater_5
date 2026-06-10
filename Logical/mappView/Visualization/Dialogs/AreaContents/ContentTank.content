@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Content id="content_tank" height="600" width="800" xmlns="http://www.br-automation.com/iat2015/contentDefinition/v2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Widgets>
+    <Widget xsi:type="widgets.brease.ToggleSwitch" id="ToggleSwitch2" top="260" left="155" width="81" zIndex="0" text="Off" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput9" top="210" left="155" width="79" zIndex="1" />
+    <Widget xsi:type="widgets.brease.Label" id="Label6" top="180" left="130" width="121" zIndex="2" text="Temperature" borderWidth="0px" fontSize="18px" />
+    <Widget xsi:type="widgets.brease.NumericOutput" id="NumericOutput2" top="345" left="160" width="79" zIndex="3" />
+    <Widget xsi:type="widgets.brease.Label" id="Label4" top="315" left="110" width="175" zIndex="4" text="Water consumption" borderWidth="0px" fontSize="18px" />
+    <Widget xsi:type="widgets.brease.LinearGauge" id="LinearGauge1" top="140" left="470" width="110" height="245" zIndex="5" orientation="BottomToTop" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse1" top="105" left="515" width="40" height="40" zIndex="6" backColor="rgba(0, 192, 0, 1)" />
+    <Widget xsi:type="widgets.brease.Ellipse" id="Ellipse2" top="105" left="515" width="40" height="40" zIndex="7" backColor="rgba(255, 0, 0, 1)" visible="false" />
+  </Widgets>
+</Content>
